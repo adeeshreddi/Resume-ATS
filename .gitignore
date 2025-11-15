@@ -1,0 +1,17 @@
+﻿# Ignore Python env
+.venv/
+venv/
+_pycache_/
+
+# Ignore Node env
+node_modules/
+.next/
+
+# Ignore OS and system folders
+AppData/
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignore browser cache
+BraveSoftware/
