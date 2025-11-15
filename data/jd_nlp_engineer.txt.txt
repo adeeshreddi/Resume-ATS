@@ -1,0 +1,7 @@
+NLP Engineer
+
+Requirements:
+- Hands-on with Transformers and HuggingFace
+- Experience with embeddings and vector databases (FAISS, Pinecone)
+- Familiar with RAG systems
+- Experience with Docker and AWS

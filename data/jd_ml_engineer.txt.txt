@@ -1,0 +1,8 @@
+Senior Machine Learning Engineer
+
+Requirements:
+- Python and PyTorch experience
+- Worked with image segmentation (UNet, Mask R-CNN)
+- Strong knowledge of CV models and training pipelines
+- Experience with Docker and FastAPI
+- AWS or cloud experience

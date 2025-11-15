@@ -1,0 +1,7 @@
+Backend Engineer
+
+Requirements:
+- Strong Java and Spring Boot experience
+- SQL database design
+- Cloud deployment (AWS)
+- Docker and Kubernetes knowledge

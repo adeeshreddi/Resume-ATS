@@ -1,0 +1,16 @@
+Priya Singh
+Email: priya@example.com
+
+Summary
+Backend developer with strong experience in Java and cloud infrastructure.
+
+Skills
+Java, Spring Boot, SQL, Docker, Kubernetes, AWS
+
+Experience
+CloudApps — Backend Engineer (2019 - 2023)
+- Built scalable microservices in Java/Spring Boot.
+- Migrated applications to Kubernetes and AWS infrastructure.
+
+Education
+B.Tech in Computer Engineering, University Y, 2019

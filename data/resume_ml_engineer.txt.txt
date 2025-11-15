@@ -1,0 +1,17 @@
+Aadish Kumar
+Email: aadish@example.com
+
+Summary
+ML engineer with experience in computer vision and deep learning.
+
+Skills
+Python, PyTorch, TensorFlow, OpenCV, NumPy, Pandas, SQL, Docker
+
+Experience
+Acme AI — ML Engineer (2022 - 2024)
+- Built a U-Net based human and clothing segmentation pipeline, improving IoU by 6%.
+- Developed data augmentation and preprocessing pipelines using OpenCV.
+- Deployed models as REST APIs using FastAPI and Docker.
+
+Education
+B.Tech in Computer Science, Example University, 2023

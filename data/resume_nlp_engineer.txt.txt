@@ -1,0 +1,16 @@
+Rohan Sharma
+Email: rsharma@example.com
+
+Summary
+NLP engineer focusing on language models, embeddings, and information retrieval.
+
+Skills
+Python, HuggingFace Transformers, PyTorch, SQL, Elasticsearch, Docker, AWS
+
+Experience
+NLP Solutions — NLP Engineer (2021 - Present)
+- Developed RAG pipeline combining embeddings and retrieval.
+- Fine-tuned BERT classifiers for intent detection, increasing F1 by 8%.
+
+Education
+B.Tech in Information Technology, Institute X, 2022
